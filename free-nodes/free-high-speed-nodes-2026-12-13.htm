@@ -371,17 +371,13 @@ A4：检查是否V2Ray核心版本过老、TLS证书过期、配置文件路径�
 <div class="clearfix"></div>
 <div class="col-md-12 mt-5">
         <p>上一个：<a href="/free-nodes/2026-12-12-node-share.htm">12月12日→22.2M/S|2026年最新免费节点Mellow Github订阅链接地址</a></p>
+        <p>下一个：<a href="/free-nodes/2026-12-14-free-node-subscribe.htm">12月14日→19.4M/S|2026年最新免费节点Mellow Github订阅链接地址</a></p>
     </div>
 <h4>FAQ</h4>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Mellow TUN 模式的全局代理作用是什么？</h5></div>
+    <div class="panel-heading"><h5>VMess AEAD 加密在高封锁网络的作用？</h5></div>
     <div class="panel-body">
-        TUN 模式拦截系统 IP 层的所有流量，实现全局代理效果。相比 SOCKS5 只作用于特定应用，TUN 可覆盖游戏、视频和浏览器流量，保证全系统科学上网体验稳定顺畅。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>如何在 Android 手机上使用 Clash for Android？</h5></div>
-    <div class="panel-body">
-        Clash for Android 是专为移动设备开发的客户端，安装后导入订阅链接即可使用。用户可设置代理模式（全局、规则、自定义）并查看实时流量信息。它的电量消耗较低，适合长期后台运行。<hr />    </div>
+        AEAD 加密可防止数据篡改和流量特征泄露，降低被封锁和 DPI 检测风险。保证节点长期可用，提高数据传输安全性和访问可靠性，优化用户科学上网体验。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Trojan-Go 的多路复用（mux）如何开启？</h5></div>
@@ -389,9 +385,9 @@ A4：检查是否V2Ray核心版本过老、TLS证书过期、配置文件路径�
         Trojan-Go 在配置文件中通过启用 mux 参数即可实现多路复用。此功能允许多个连接共享同一隧道，减少握手延迟并提升整体传输效率，尤其在移动网络中表现出色。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>V2RayA 在 Linux 系统中如何开机自启？</h5></div>
+    <div class="panel-heading"><h5>如何在 Android 手机上使用 Clash for Android？</h5></div>
     <div class="panel-body">
-        可通过 systemd 创建启动项或在启动脚本中添加 V2RayA 启动命令。编辑 /etc/systemd/system/v2raya.service 文件并设置 `Restart=always`，执行 `systemctl enable v2raya` 使其随系统自动启动。<hr />    </div>
+        Clash for Android 是专为移动设备开发的客户端，安装后导入订阅链接即可使用。用户可设置代理模式（全局、规则、自定义）并查看实时流量信息。它的电量消耗较低，适合长期后台运行。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>WinXray 是否支持 VMess + TLS + WS 模式？</h5></div>
@@ -399,19 +395,19 @@ A4：检查是否V2Ray核心版本过老、TLS证书过期、配置文件路径�
         是的，WinXray 支持该组合。用户需填写正确的 host、path、端口及证书验证方式。若节点来自订阅源，将自动识别相应参数；否则需手动输入与服务端一致的配置项。<hr />    </div>
 </div>
 <div class="panel panel-default">
+    <div class="panel-heading"><h5>Sing-box 如何按域名分流优化浏览器流量？</h5></div>
+    <div class="panel-body">
+        Sing-box 可通过规则匹配域名，将浏览器流量分配到最优节点。结合策略组，可保证网页访问速度和稳定性，同时优化视频和游戏等其他流量，提高整体网络体验。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Mellow TUN 模式的全局代理作用是什么？</h5></div>
+    <div class="panel-body">
+        TUN 模式拦截系统 IP 层的所有流量，实现全局代理效果。相比 SOCKS5 只作用于特定应用，TUN 可覆盖游戏、视频和浏览器流量，保证全系统科学上网体验稳定顺畅。<hr />    </div>
+</div>
+<div class="panel panel-default">
     <div class="panel-heading"><h5>Mellow 如何配置透明代理？</h5></div>
     <div class="panel-body">
         Mellow 通过 tun2socks 技术实现透明代理。只需在配置文件中启用该功能，系统所有网络流量都会自动转发到代理内核，用户无需手动设置系统代理参数。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>VMess AEAD 加密在高封锁网络的作用？</h5></div>
-    <div class="panel-body">
-        AEAD 加密可防止数据篡改和流量特征泄露，降低被封锁和 DPI 检测风险。保证节点长期可用，提高数据传输安全性和访问可靠性，优化用户科学上网体验。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>V2Ray 的路由规则可设置哪些匹配条件？</h5></div>
-    <div class="panel-body">
-        路由规则支持按域名、IP 地址、端口、协议类型或用户标签进行匹配。结合策略组，可实现国内直连、国外代理或特定节点定向分流，满足不同网络需求。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Hysteria2 的 QUIC 模式相比 TCP 有哪些优势？</h5></div>
@@ -419,9 +415,14 @@ A4：检查是否V2Ray核心版本过老、TLS证书过期、配置文件路径�
         QUIC 协议基于 UDP，可减少握手延迟并在高丢包环境下保持较好体验。Hysteria2 对 QUIC 进行了优化，支持自适应拥塞控制与加密，能在移动网络中比 TCP 拥有更快的响应速度。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Sing-box 如何按域名分流优化浏览器流量？</h5></div>
+    <div class="panel-heading"><h5>V2Ray 的路由规则可设置哪些匹配条件？</h5></div>
     <div class="panel-body">
-        Sing-box 可通过规则匹配域名，将浏览器流量分配到最优节点。结合策略组，可保证网页访问速度和稳定性，同时优化视频和游戏等其他流量，提高整体网络体验。    </div>
+        路由规则支持按域名、IP 地址、端口、协议类型或用户标签进行匹配。结合策略组，可实现国内直连、国外代理或特定节点定向分流，满足不同网络需求。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>V2RayA 在 Linux 系统中如何开机自启？</h5></div>
+    <div class="panel-body">
+        可通过 systemd 创建启动项或在启动脚本中添加 V2RayA 启动命令。编辑 /etc/systemd/system/v2raya.service 文件并设置 `Restart=always`，执行 `systemctl enable v2raya` 使其随系统自动启动。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -469,16 +470,16 @@ A4：检查是否V2Ray核心版本过老、TLS证书过期、配置文件路径�
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
-                        <li class="py-2"><a href="/free-nodes/2026-11-28-free-node-subscribe.htm" title="11月28日→19.6M/S|2026年最新免费节点Mellow Github订阅链接地址">11月28日→19.6M/S|2026年最新免费节点Mellow Github订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-26-free-subscribe-node.htm" title="11月26日→20.3M/S|2026年最新免费节点Mellow Github订阅链接地址">11月26日→20.3M/S|2026年最新免费节点Mellow Github订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-12-13.htm" title="12月13日→20.6M/S|2026年最新免费节点Mellow Github订阅链接地址">12月13日→20.6M/S|2026年最新免费节点Mellow Github订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-12-3.htm" title="12月3日→22.9M/S|2026年最新免费节点Mellow Github订阅链接地址">12月3日→22.9M/S|2026年最新免费节点Mellow Github订阅链接地址</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/2026-12-10-node-share.htm" title="12月10日→20M/S|2026年最新免费节点Mellow Github订阅链接地址">12月10日→20M/S|2026年最新免费节点Mellow Github订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-11-19.htm" title="11月19日→18.4M/S|2026年最新免费节点Mellow Github订阅链接地址">11月19日→18.4M/S|2026年最新免费节点Mellow Github订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-12-8-free-subscribe-node.htm" title="12月8日→20.9M/S|2026年最新免费节点Mellow Github订阅链接地址">12月8日→20.9M/S|2026年最新免费节点Mellow Github订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-12-1.htm" title="12月1日→18M/S|2026年最新免费节点Mellow Github订阅链接地址">12月1日→18M/S|2026年最新免费节点Mellow Github订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-18-free-subscribe-node.htm" title="11月18日→18.7M/S|2026年最新免费节点Mellow Github订阅链接地址">11月18日→18.7M/S|2026年最新免费节点Mellow Github订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-11-7.htm" title="11月7日→18.4M/S|2025年最新免费节点Mellow Github订阅链接地址">11月7日→18.4M/S|2025年最新免费节点Mellow Github订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-12-14-free-node-subscribe.htm" title="12月14日→19.4M/S|2026年最新免费节点Mellow Github订阅链接地址">12月14日→19.4M/S|2026年最新免费节点Mellow Github订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-11-25.htm" title="11月25日→19.7M/S|2026年最新免费节点Mellow Github订阅链接地址">11月25日→19.7M/S|2026年最新免费节点Mellow Github订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-12-3.htm" title="12月3日→22.9M/S|2026年最新免费节点Mellow Github订阅链接地址">12月3日→22.9M/S|2026年最新免费节点Mellow Github订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-11-15.htm" title="11月15日→22.6M/S|2026年最新免费节点Mellow Github订阅链接地址">11月15日→22.6M/S|2026年最新免费节点Mellow Github订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-12-19.htm" title="12月19日→22.1M/S|2026年最新免费节点Mellow Github订阅链接地址">12月19日→22.1M/S|2026年最新免费节点Mellow Github订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-14-free-subscribe-node.htm" title="11月14日→21.1M/S|2026年最新免费节点Mellow Github订阅链接地址">11月14日→21.1M/S|2026年最新免费节点Mellow Github订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-16-free-node-subscribe.htm" title="11月16日→19.3M/S|2026年最新免费节点Mellow Github订阅链接地址">11月16日→19.3M/S|2026年最新免费节点Mellow Github订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-11-13.htm" title="11月13日→18.2M/S|2026年最新免费节点Mellow Github订阅链接地址">11月13日→18.2M/S|2026年最新免费节点Mellow Github订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-high-speed-nodes-2026-12-13.htm" title="12月13日→20.6M/S|2026年最新免费节点Mellow Github订阅链接地址">12月13日→20.6M/S|2026年最新免费节点Mellow Github订阅链接地址</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -490,7 +491,7 @@ A4：检查是否V2Ray核心版本过老、TLS证书过期、配置文件路径�
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">13</span> <a href="/date/2026-12/" title="2026-12 归档">2026-12</a></h4>
+                <h4><span class="badge" style="float: right;">20</span> <a href="/date/2026-12/" title="2026-12 归档">2026-12</a></h4>
             </li>
                         <li class="py-2">
                 <h4><span class="badge" style="float: right;">25</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
